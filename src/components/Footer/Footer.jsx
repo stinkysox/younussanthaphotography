@@ -32,7 +32,7 @@ const Footer = () => {
         {/* Social Icons */}
         <div className="footer-socials">
           <a
-            href="https://www.instagram.com/weddings_by_hk?utm_source=ig_web_button_share_sheet&igsh=Nm1kaGc4azJycW9o"
+            href="https://www.instagram.com/younus_santhaphotography/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Instagram"
@@ -41,7 +41,7 @@ const Footer = () => {
           </a>
 
           <a
-            href="https://wa.me/+918979841076"
+            href="https://wa.me/+917010154786"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="WhatsApp"
