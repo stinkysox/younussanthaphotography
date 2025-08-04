@@ -96,11 +96,10 @@ const TeasersSection = () => {
   // Instagram reel links - moved to useMemo for optimization
   const instagramReels = useMemo(
     () => [
-      "https://www.instagram.com/reel/DGrwHOIh6vA/?utm_source=ig_web_copy_link&igsh=ZHowc2c2ZW11bGJj",
-      "https://www.instagram.com/reel/DGXktHnvWek/?utm_source=ig_web_copy_link&igsh=MW5vb2Rtc2I3MGh5Zw==",
+      "https://www.instagram.com/reel/DF4u0tbh5TY/?utm_source=ig_web_copy_link&igsh=MWEycDVjajQ1MHp4YQ==",
+      "https://www.instagram.com/reel/DF4JV8CBQ6b/?utm_source=ig_web_copy_link&igsh=aGlyM2k0cmo5b3J4",
       "https://www.instagram.com/reel/DGF6MkVPBmB/?utm_source=ig_web_copy_link&igsh=MXFicXYwemwzYzIzZA==",
       "https://www.instagram.com/reel/DFSs53cPRJu/?utm_source=ig_web_copy_link&igsh=cGE5cm1nNzV0N294",
-      "https://www.instagram.com/reel/DLIJpgQNAYK/?utm_source=ig_web_copy_link&igsh=MWR4dDNjazV4M3N6eQ==",
     ],
     []
   );
